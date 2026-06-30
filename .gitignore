@@ -4,24 +4,33 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 
-# Virtual environments
+# Virtual environment
 .venv/
 venv/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Data
-data/raw/
-data/processed/
+# Data contents, but keep folder structure
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Results contents, but keep folder structure
+results/*
+!results/.gitkeep
+
+reports/figures/*
+!reports/figures/.gitkeep
+
+# Large/generated files
 *.csv
 *.parquet
 *.pkl
+*.h5
 
-# Results
-results/
-reports/figures/
-
-# OS / editor
-.DS_Store
+# Editor/system
 .vscode/
+.DS_Store
