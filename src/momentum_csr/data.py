@@ -1,6 +1,5 @@
 import yfinance as yf
 import pandas as pd
-import numpy as np
 
 def get_ohlcv(tickers: list[str],
               period: str = 'max', 
@@ -12,9 +11,11 @@ def get_ohlcv(tickers: list[str],
 
     """
     
-    TAKES A LIST OF TICKERS AND RETURNS OHLCV FROM
-    YAHOO FINANCE DATA IN A PANDAS DATAFRAME
-    
+    Takes a list of tickers and downloads
+    OHLCV data from Yahoo Finance then 
+    returns that data as a pd.DataFrame
+    with DateTime index
+
     """
 
     data = yf.download(tickers,
